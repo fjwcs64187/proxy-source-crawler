@@ -5,8 +5,10 @@ https://kzeng.github.io/docs/clash.yaml
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
 https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.yaml
+https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
 https://raw.githubusercontent.com/hello-world-1989/cn-news/refs/heads/main/clash-free.yaml
 https://raw.githubusercontent.com/juerson/actix-cfwks-subconverter-yaml/master/config.yaml
 https://raw.githubusercontent.com/lanzm/MetaFetch/master/config.yaml
 https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml
 https://raw.githubusercontent.com/yugezhang27-bit/my-free-nodes/main/clash.yaml
+https://raw.githubusercontent.com/zyufa/freeSub-cn/main/clash.yaml
