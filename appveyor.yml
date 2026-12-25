@@ -4,6 +4,10 @@ build: off
 
 environment:
   PYTHONUTF8: "1"
+  GH_PUSH_TOKEN:
+    secure: f06MSRt3ygP6OYRNaXGrvw/0GBUbbeeURV6qaMaYZHy6llhOqW9eL29GBRPTlBwE
+  GH_TOKEN:
+    secure: f06MSRt3ygP6OYRNaXGrvw/0GBUbbeeURV6qaMaYZHy6llhOqW9eL29GBRPTlBwE
 
 install:
   - sh: |
