@@ -44,6 +44,7 @@ SEED_HTTP_SOURCES = [
 ]
 
 GITHUB_QUERIES_AIRPORT = [
+    "clash free pushed:>2026-01-01",
     "clash.yaml in:path pushed:>2026-01-01",
     "free-nodes clash pushed:>2026-01-01",
     "v2ray sub.yaml pushed:>2026-01-01",
@@ -112,19 +113,69 @@ def validate_http_source(url: str) -> tuple[str, bool, int]:
         return url, False, 0
 
 
+DATE_URL_RE = re.compile(r"(?:20\d{2}[-/_.]?(?:0[1-9]|1[0-2])[-/_.]?(?:0[1-9]|[12]\d|3[01])|(?:0[1-9]|1[0-2])[-/_](?:0[1-9]|[12]\d|3[01])[-/_]20\d{2})")
+SUB_URL_RE = re.compile(r"https?://[^\s\"'<>()\[\]]+")
+SKIP_HOSTS = ("github.com", "t.me", "telegram.me", "shields.io", "img.shields.io", "badge", "youtube.com", "youtu.be", "twitter.com", "x.com", "google.com")
+
+
+def is_fixed_sub_url(url: str) -> bool:
+    low = url.lower()
+    if DATE_URL_RE.search(low):
+        return False
+    if any(h in low for h in SKIP_HOSTS):
+        return False
+    if any(low.endswith(ext) for ext in (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".ico", ".html", ".htm", ".md", ".zip", ".exe", ".apk", ".dmg")):
+        return False
+    return any(k in low for k in ("clash", "sub", "node", "v2ray", "yaml", "yml", "raw.githubusercontent.com", "workers.dev", "pages.dev", "txt"))
+
+
+def extract_readme_subs(repo_item: tuple[str, str]) -> list[str]:
+    full, branch = repo_item
+    out: list[str] = []
+    for name in ("README.md", "readme.md"):
+        url = f"https://raw.githubusercontent.com/{full}/{branch}/{name}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "proxy-source-crawler/1.0"})
+            with urllib.request.urlopen(req, timeout=8) as r:
+                if r.status != 200:
+                    continue
+                txt = r.read(128 * 1024).decode("utf-8", "replace")
+            for u in SUB_URL_RE.findall(txt):
+                u = u.rstrip(".,;:)`\"'")
+                if is_fixed_sub_url(u):
+                    out.append(u)
+            break
+        except Exception:
+            continue
+    return out
+
+
 def main() -> int:
     airport_candidates = set(SEED_AIRPORT_SUBS)
     http_candidates = set(SEED_HTTP_SOURCES)
 
-    # Discover fresh airport repos via GitHub API
+    # Discover fresh airport repos via GitHub API (up to 100 repos per run)
+    seen_repos: dict[str, str] = {}
     for q in GITHUB_QUERIES_AIRPORT:
-        for repo in gh_search_repos(q, per_page=8):
+        for repo in gh_search_repos(q, per_page=100):
             full = repo.get("full_name")
             branch = repo.get("default_branch") or "main"
-            if not full:
-                continue
-            for fn in RAW_SUB_CANDIDATES:
-                airport_candidates.add(f"https://raw.githubusercontent.com/{full}/{branch}/{fn}")
+            if full and full not in seen_repos:
+                seen_repos[full] = branch
+            if len(seen_repos) >= 100:
+                break
+        if len(seen_repos) >= 100:
+            break
+
+    print(f"[crawl] Discovered {len(seen_repos)} unique airport repos, scanning fixed files + README.md...", flush=True)
+    for full, branch in seen_repos.items():
+        for fn in RAW_SUB_CANDIDATES:
+            airport_candidates.add(f"https://raw.githubusercontent.com/{full}/{branch}/{fn}")
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=20) as ex:
+        for urls in ex.map(extract_readme_subs, list(seen_repos.items())):
+            for u in urls:
+                airport_candidates.add(u)
 
     # Discover fresh HTTP proxy list repos via GitHub API
     for q in GITHUB_QUERIES_HTTP:
