@@ -1,3 +1,5 @@
+https://a2315758011.github.io/free-sub-hub/clash.yaml
+https://a2315758011.github.io/free-sub-hub/v2ray.txt
 https://apps.apple.com/app/v2box-v2ray-client/id6446814690
 https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690
 https://blog.bgcbuilding.com/freeharbor/sub/all.base64.txt
@@ -7,8 +9,6 @@ https://blog.bgcbuilding.com/freeharbor/sub/verified.txt
 https://blue2sea.com/clash/7668d594abb4ab7cb554ed5178655c12
 https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/verified/configs_base64.txt
 https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/clash.yaml
-https://cdn.jsdelivr.net/gh/cheney-hub/free-clash@main/free_clash.yaml
-https://cdn.jsdelivr.net/gh/cheney-hub/free-clash@main/subscription.txt
 https://cdn.jsdelivr.net/gh/ermaozi01/free_clash_vpn/subscribe/clash.yml
 https://cdn.jsdelivr.net/gh/ermaozi01/free_clash_vpn/subscribe/v2ray.txt
 https://cdn.jsdelivr.net/gh/guo0914/Free-Node@main/clash.yaml
@@ -21,7 +21,6 @@ https://cdn.jsdelivr.net/gh/hamzawih0/zorVPN/ZorVPN.yaml
 https://cdn.jsdelivr.net/gh/hulibuld/free-nodes-daily@main/output/base64.txt
 https://cdn.jsdelivr.net/gh/hulibuld/free-nodes-daily@main/output/clash.yaml
 https://cdn.jsdelivr.net/gh/kaneki649717/free-nodes-sub@main/sub.yaml
-https://cdn.jsdelivr.net/gh/longyang1233/free-nodes-sub@main/clash.yaml
 https://cdn.jsdelivr.net/gh/morpheusadam/v2ray-config@main/subs/bundles/top.txt
 https://cdn.jsdelivr.net/gh/morpheusadam/v2ray-config@main/subs/bundles/verified-iran.txt
 https://cdn.jsdelivr.net/gh/morpheusadam/v2ray-config@main/subs/bundles/verified-lite.txt
@@ -178,6 +177,8 @@ https://cdn.jsdelivr.net/gh/yuluo688/clash-hot-countries@master/clash-hot-countr
 https://clash-sub-aggregator.a8515380f3.workers.dev/
 https://d.zrfme.com/vless-all
 https://fastly.jsdelivr.net/gh/ghostLL/free-nodes@main/subs/free-nodes.yaml
+https://gcore.jsdelivr.net/gh/Berlinye555/vpn-node-crawler@main/output/clash.yaml
+https://gcore.jsdelivr.net/gh/Berlinye555/vpn-node-crawler@main/output/sub.base64
 https://gcore.jsdelivr.net/gh/zueston/proxy-hub@main/out/base64.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/clash.yaml
@@ -215,8 +216,6 @@ https://lemonnova.github.io/free-clash-nodes/sub/nodes.txt
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64
-https://nodes.udptoos.com/subscriptions/base64.txt
-https://nodes.udptoos.com/subscriptions/clash.yaml
 https://nodesradar.com/
 https://nodesradar.com/ar/
 https://nodesradar.com/es/
@@ -833,8 +832,6 @@ https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub
 https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/V2Ray.yml
 https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/mihomo.yml
 https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/sub.yml
-https://raw.githubusercontent.com/cheney-hub/free-clash/main/free_clash.yaml
-https://raw.githubusercontent.com/cheney-hub/free-clash/main/subscription.txt
 https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt
 https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt
 https://raw.githubusercontent.com/ches2010/free-sub/main/clash.yaml
@@ -882,7 +879,6 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
-https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml
 https://raw.githubusercontent.com/marshall888666/free_clash_subscribe/main/source/clash-meta-2.yaml
 https://raw.githubusercontent.com/marshall888666/free_clash_subscribe/main/source/clash-meta.yaml
 https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub
@@ -1077,6 +1073,7 @@ https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/clash.yaml
 https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/nodes.txt
 https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/shadowrocket.txt
 https://raw.githubusercontent.com/v2raydog-node/free-nodes/main/v2ray.txt
+https://raw.githubusercontent.com/vluma/free-vpn2clash/refs/heads/main/output/free-VPN.yaml
 https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml
 https://raw.githubusercontent.com/wangzihaonick/free-europe-nodes/main/clash.yaml
 https://raw.githubusercontent.com/wenxig/alvin9999-sub/refs/heads/main/data/sub.txt
