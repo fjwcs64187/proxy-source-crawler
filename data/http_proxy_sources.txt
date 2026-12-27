@@ -1,4 +1,3 @@
-https://raw.githubusercontent.com/6yyn/free-proxy-list/main/http.txt
 https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/http.txt
 https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt
 https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt
